@@ -1,0 +1,13 @@
+{
+  "name": "virtualis-narezki",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Root commands for running the Virtualis Narezki web interface locally",
+  "scripts": {
+    "install:app": "npm --prefix app/web ci",
+    "start": "npm --prefix app/web run dev",
+    "dev": "npm --prefix app/web run dev",
+    "build": "npm --prefix app/web run build",
+    "test": "npm --prefix app/web test"
+  }
+}
