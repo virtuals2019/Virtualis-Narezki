@@ -5,7 +5,7 @@
   "description": "Virtualis Narezki desktop and web development commands",
   "scripts": {
     "install:app": "npm --prefix app/web ci",
-    "start": "cargo tauri dev --manifest-path app/src-tauri/Cargo.toml",
+    "start": "cd app/src-tauri && cargo tauri dev",
     "dev:web": "npm --prefix app/web run dev",
     "build:web": "npm --prefix app/web run build",
     "test": "npm --prefix app/web run test"
