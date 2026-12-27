@@ -4,6 +4,8 @@
   "version": "1.0.6",
   "identifier": "app.viralcut2",
   "build": {
+    "beforeDevCommand": "npm --prefix ../web run dev -- --host 127.0.0.1",
+    "devUrl": "http://127.0.0.1:5173",
     "frontendDist": "../web/dist"
   },
   "app": {
