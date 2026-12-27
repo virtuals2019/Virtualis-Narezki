@@ -2,12 +2,12 @@
   "name": "virtualis-narezki",
   "version": "1.0.0",
   "private": true,
-  "description": "Root commands for running the Virtualis Narezki web interface locally",
+  "description": "Virtualis Narezki desktop and web development commands",
   "scripts": {
     "install:app": "npm --prefix app/web ci",
-    "start": "npm --prefix app/web run dev",
-    "dev": "npm --prefix app/web run dev",
-    "build": "npm --prefix app/web run build",
-    "test": "npm --prefix app/web test"
+    "start": "cargo tauri dev --manifest-path app/src-tauri/Cargo.toml",
+    "dev:web": "npm --prefix app/web run dev",
+    "build:web": "npm --prefix app/web run build",
+    "test": "npm --prefix app/web run test"
   }
 }
