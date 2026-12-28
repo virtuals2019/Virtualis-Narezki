@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "ViralCut2",
+  "productName": "Virtualis Narezki",
   "version": "1.0.6",
   "identifier": "app.viralcut2",
   "build": {
@@ -11,7 +11,7 @@
   "app": {
     "windows": [
       {
-        "title": "ViralCut2",
+        "title": "Virtualis Narezki",
         "width": 1440,
         "height": 900,
         "minWidth": 1100,
