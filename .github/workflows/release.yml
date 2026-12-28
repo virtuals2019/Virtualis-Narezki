@@ -1,4 +1,4 @@
-name: Release ViralCut2
+name: Release Virtualis Narezki
 
 on:
   push:
@@ -231,9 +231,9 @@ jobs:
         with:
           projectPath: app
           tagName: ${{ github.event_name == 'workflow_dispatch' && inputs.tag_name || github.ref_name }}
-          releaseName: "ViralCut2 ${{ github.event_name == 'workflow_dispatch' && inputs.tag_name || github.ref_name }}"
+          releaseName: "Virtualis Narezki ${{ github.event_name == 'workflow_dispatch' && inputs.tag_name || github.ref_name }}"
           releaseBody: |
-            ## ViralCut2 Release
+            ## Virtualis Narezki Release
             - **Windows x64** (`.exe` / `.msi`): поддержка GPU-рендера (NVIDIA NVENC, AMD AMF, Intel QuickSync, Vulkan Video, MediaFoundation) + CPU fallback; Whisper с ускорением Vulkan + CPU fallback.
             - **macOS Intel (x86_64)** (`.dmg`): нативная сборка для Mac на Intel.
             - **macOS Apple Silicon (arm64)** (`.dmg`): нативная сборка для Mac M1/M2/M3/M4.
