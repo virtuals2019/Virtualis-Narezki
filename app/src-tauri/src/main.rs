@@ -1,6 +1,6 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 
-//! ViralCut2 — файл или ссылка → моменты → вертикальные клипы
+//! Virtualis Narezki — файл или ссылка → моменты → вертикальные клипы
 //! с субтитрами, всё локально.
 
 mod analyze;
@@ -31,7 +31,7 @@ fn main() {
     }
 
     if let Err(err) = run_app() {
-        eprintln!("ViralCut2 не запустился: {err}");
+        eprintln!("Virtualis Narezki не запустился: {err}");
         std::process::exit(1);
     }
 }
